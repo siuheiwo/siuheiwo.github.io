@@ -1,0 +1,11 @@
+---
+title: "Travelling"
+aliases:
+  - /travelling/
+---
+
+![Crater Lake, 2018](images/travel1.JPG)
+
+![Newport, 2019](images/travel3.JPG)
+
+![Washington Park, 2020](images/travel2.jpeg)

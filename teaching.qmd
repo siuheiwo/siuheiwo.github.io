@@ -1,0 +1,38 @@
+---
+title: "Teaching"
+aliases:
+  - /teaching/
+  - /teaching/2026-spring-ins-307
+  - /teaching/2025-fall-pol-202
+  - /teaching/2025-fall-pol-201
+  - /teaching/2025-fall-ins-513
+---
+
+## American University of Sharjah
+
+Department of International Studies, Sharjah, United Arab Emirates
+
+```{=html}
+<div class="pub-list">
+<div class="pub-entry">
+<div class="pub-title">INS 307: Introduction to International Security</div>
+<div class="pub-authors">Undergraduate course <span class="pub-status">Spring 2026</span></div>
+<div class="pub-actions"><a class="btn-pill btn-solid" href="https://drive.google.com/file/d/1Vb48914DeoZBrv8ZO5TTVrG4lcrw2hQm/view?usp=drive_link" target="_blank">Syllabus</a><a class="btn-pill btn-outline" href="https://drive.google.com/file/d/1FZ4fLECXIV3IgOtPV-_PiUkdTae6fnvA/view?usp=sharing" target="_blank">Teaching Evaluation</a></div>
+</div>
+<div class="pub-entry">
+<div class="pub-title">POL 201: Introduction to Political Science</div>
+<div class="pub-authors">Undergraduate course <span class="pub-status">Fall 2025 and Spring 2026</span></div>
+<div class="pub-actions"><a class="btn-pill btn-solid" href="https://drive.google.com/file/d/1HzpvdTgFsc9JHXQee7CZFA3CaVHkv6Cy/view?usp=drive_link" target="_blank">Syllabus</a><a class="btn-pill btn-outline" href="https://drive.google.com/file/d/1FZ4fLECXIV3IgOtPV-_PiUkdTae6fnvA/view?usp=sharing" target="_blank">Teaching Evaluation</a></div>
+</div>
+<div class="pub-entry">
+<div class="pub-title">POL 202: Introduction to International Relations</div>
+<div class="pub-authors">Undergraduate course <span class="pub-status">Fall 2025</span></div>
+<div class="pub-actions"><a class="btn-pill btn-solid" href="https://drive.google.com/file/d/1WQXOXIptneomKQIqXrbwtLzJj2HtLbVW/view?usp=sharing" target="_blank">Syllabus</a><a class="btn-pill btn-outline" href="https://drive.google.com/file/d/17G5HxL6YxjJXlAV350QPyh8hQ5dl-RJc/view?usp=drive_link" target="_blank">Teaching Evaluation</a></div>
+</div>
+<div class="pub-entry">
+<div class="pub-title">INS 513: Grand Strategy and U.S.–China Relations</div>
+<div class="pub-authors">Graduate course <span class="pub-status">Fall 2025</span></div>
+<div class="pub-actions"><a class="btn-pill btn-solid" href="https://drive.google.com/file/d/12wKV1N85lH8OnGB4__iqIDaorcr6WdDe/view?usp=sharing" target="_blank">Syllabus</a><a class="btn-pill btn-outline" href="https://drive.google.com/file/d/1FKNjTQltaxGREI0xq9zCufIXh1OZbSWX/view?usp=sharing" target="_blank">Teaching Evaluation</a></div>
+</div>
+</div>
+```

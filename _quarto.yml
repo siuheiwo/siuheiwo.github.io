@@ -1,0 +1,57 @@
+project:
+  type: website
+  output-dir: docs
+  render:
+    - "*.qmd"
+  resources:
+    - .nojekyll
+
+website:
+  title: "Jackie S.H. Wong"
+  description: "Assistant Professor of International Studies at the American University of Sharjah. Research on NLP, LLMs, Chinese foreign policy, international security, and computational social science."
+  site-url: "https://siuheiwo.github.io"
+  open-graph: true
+  google-analytics: "G-RQQ4JB5D1Y"
+  twitter-card:
+    creator: "@SiuHeiWong2"
+  navbar:
+    background: "#f8fcff"
+    foreground: "#1f2d3d"
+    left:
+      - text: Book Project
+        href: book-project.qmd
+      - text: Research
+        menu:
+          - text: Publications
+            href: publications.qmd
+          - text: Working Papers
+            href: working-papers.qmd
+      - text: Media Interviews
+        href: media.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: CV
+        href: cv.qmd
+      - text: Travelling
+        href: travelling.qmd
+    right:
+      - text: "{{< ai google-scholar >}}"
+        href: https://scholar.google.com/citations?user=KchozygAAAAJ&hl=en
+        target: _blank
+      - icon: twitter-x
+        href: https://twitter.com/SiuHeiWong2
+        target: _blank
+  page-footer:
+    left: "Jackie S.H. Wong &copy; 2026"
+    right: "Built with [Quarto](https://quarto.org) using the [Quarto Academic template](https://github.com/drganghe/quarto-academic-website-template)"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    link-external-newwindow: true
+    email-obfuscation: javascript
+    include-in-header:
+      text: |
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">

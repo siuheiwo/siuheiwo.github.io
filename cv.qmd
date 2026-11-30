@@ -1,0 +1,14 @@
+---
+title: "CV"
+aliases:
+  - /cv/
+  - /resume/
+---
+
+[Download my CV (PDF)](https://drive.google.com/file/d/1JRcma9oUm1gSjr9zgTL1N2XcOQs2KuqE/view)
+
+<iframe src="https://drive.google.com/file/d/1JRcma9oUm1gSjr9zgTL1N2XcOQs2KuqE/preview" width="100%" height="800" style="border:0"></iframe>
+
+<!-- previous CVs:
+https://drive.google.com/file/d/1JH3mvbGqnAUspJ9vBa-XQOjC8uRaawTq/preview
+https://drive.google.com/file/d/1Mz4itpCTYICAwTaLVyNWvHA0TZwLIdM9/preview -->

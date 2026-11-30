@@ -1,0 +1,55 @@
+/* css styles (colours and research-page components follow shinghon.github.io) */
+
+/* site tweaks */
+.quarto-about-trestles .about-entity .about-link { font-size: 0.9rem; }
+main img { max-width: 100%; height: auto; }
+/* move the avatar | text divider left (template default: 42%) */
+@media (min-width: 992px) { body div.quarto-about-trestles .about-entity { flex: 0 0 36%; } }
+/* keep "Assistant Professor, American University of Sharjah" on one line on desktop */
+@media (min-width: 992px) {
+  .quarto-about-trestles .about-entity .subtitle { white-space: nowrap; font-size: 1.05rem; }
+}
+
+/* book project: photo floats right of the text on wide screens */
+.float-photo { float: right; margin: 0 0 1rem 1.5rem; width: 35%; }
+@media (max-width: 767px) { .float-photo { float: none; width: 100%; margin: 0 0 1rem 0; } }
+
+/* research page: pill buttons + collapsible panels */
+.pub-entry { padding: 1.1rem 0; border-bottom: 1px solid #e5e7eb; }
+.pub-entry:last-child { border-bottom: none; }
+.pub-title { font-weight: 600; font-size: 1.05rem; line-height: 1.4; }
+.pub-authors { font-size: 0.95rem; color: #4b5563; margin-top: 0.2rem; }
+.pub-venue { font-size: 0.95rem; color: #4b5563; margin-top: 0.1rem; }
+.pub-status { font-style: italic; color: #6b7280; }
+.pub-actions { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.6rem; }
+.btn-pill { display: inline-block; padding: 0.2rem 0.85rem; font-size: 0.72rem; font-weight: 600;
+  border-radius: 999px; border: 1px solid #d1d5db; background: transparent; color: #4b5563;
+  text-transform: uppercase; letter-spacing: 0.04em; line-height: 1.6; cursor: pointer; text-decoration: none; }
+.btn-pill.btn-outline:hover, .btn-pill.btn-outline.active { border-color: #ffb81c; background: #fff4d6; color: #1f2d3d; }
+.btn-pill.btn-ssrn { background: #ffd100; border-color: #ffd100; color: #1f2d3d; }
+.btn-pill.btn-ssrn:hover { background: #ffb81c; border-color: #ffb81c; color: #1f2d3d; }
+.btn-pill.btn-solid { background: #ffb81c; border-color: #ffb81c; color: #1f2d3d; }
+.btn-pill.btn-solid:hover { background: #e6a200; border-color: #e6a200; color: #1f2d3d; }
+.pub-collapse { display: none; margin-top: 0.7rem; padding: 0.8rem 1rem; background: #f8f9fa;
+  border-left: 3px solid #ffb81c; border-radius: 4px; font-size: 0.93rem; }
+.pub-collapse.show { display: block; }
+.pub-collapse p:last-child, .pub-collapse ul { margin-bottom: 0; }
+
+/* keep citation badges on the same line as the reference */
+.__dimensions_badge_embed__, span.altmetric-embed[data-doi] {
+  display: inline-block !important; vertical-align: middle; margin-left: 0.35rem; line-height: 1;
+}
+.__dimensions_badge_embed__ > * { display: inline-block; vertical-align: middle; }
+
+/* link colour: blue (#2774AE); hovers and buttons: gold (#FFB81C) */
+:root {
+  --bs-link-color: #2774ae; --bs-link-color-rgb: 39, 116, 174;
+  --bs-link-hover-color: #ffb81c; --bs-link-hover-color-rgb: 255, 184, 28;
+}
+
+/* navbar hover matches link colour */
+body .navbar.navbar-expand-lg { --bs-navbar-hover-color: #ffb81c; --bs-navbar-brand-hover-color: #ffb81c; --bs-nav-link-hover-color: #ffb81c; }
+body .navbar .navbar-nav .nav-link:hover, body .navbar .navbar-nav .nav-link:focus-visible,
+body .navbar .navbar-brand:hover,
+body .navbar .quarto-navbar-tools .quarto-navigation-tool:hover,
+body .navbar .dropdown-item:hover, body .navbar .dropdown-item:focus-visible { color: #ffb81c !important; }
