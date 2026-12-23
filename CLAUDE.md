@@ -20,7 +20,7 @@ GitHub Pages serves the committed `docs/` folder from `master` (Settings → Pag
 
 - `_quarto.yml`: navbar (Book Project, Research ▾ Publications / Working Papers, Media Interviews, Teaching, CV, Travelling), footer and theme. Navbar icons use the academicons extension in `_extensions/`.
 - `styles.css`: blue `#2774ae` links, gold `#ffb81c` hovers and buttons, plus the `.pub-entry` / `.btn-pill` / `.pub-collapse` components used on the research and teaching pages.
-- `index.qmd`: homepage using the about layout (`trestles`), headshot `images/headshot.jpg` (a 600px square head-and-shoulders crop, shown round; `pro_pic.jpg` is the older photo and is no longer used).
+- `index.qmd`: homepage using the about layout (`trestles`), headshot `images/headshot.jpg` (the full portrait photo at 800×1200, shown as a rounded rectangle 20em wide; `pro_pic.jpg` is the older photo and is no longer used).
 - **`papers.json` + `make_research.py`**: the source of truth for publications and working papers. Edit the JSON, then run the script. **Never hand-edit `publications.qmd`, `media.qmd` or `working-papers.qmd`.** `"me"` is bolded, names in `"coauthors"` are linked, and `venue` / `abstract` / `highlights` are trusted HTML. Optional fields `abstract`, `highlights` and `presented` become toggle buttons. Each entry under `links` becomes a gold pill, and an `SSRN` link gets its own style. A `doi` adds Dimensions and Altmetric badges.
 - `teaching.qmd`: course entries as hand-written HTML in the same pill style.
 - `cv.qmd`: embeds a Google Drive PDF. To update the CV, swap the file ID in both URLs.
