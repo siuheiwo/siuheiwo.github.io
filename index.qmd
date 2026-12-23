@@ -7,8 +7,8 @@ toc: false
 about:
   id: hero
   template: trestles
-  image-width: 20em
-  image-shape: rounded
+  image-width: 14em
+  image-shape: round
   links:
     - icon: envelope
       text: Email
